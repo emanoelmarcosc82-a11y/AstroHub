@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASTRO HUB | ASTROLEGION</title>
+<style>
+:root{--bg:#070b16;--panel:#101a2d;--panel2:#0c1425;--blue:#38bdf8;--cyan:#67e8f9;--text:#e8f4ff;--muted:#91a4bd;--line:#203451;--green:#4ade80}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#12345a 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:245px;padding:26px 18px;background:#080f1e;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#0ea5e9,#1e40af);display:grid;place-items:center;font-size:24px;box-shadow:0 0 24px #0ea5e955}.brand strong{letter-spacing:2px;font-size:18px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:3px}.nav-label{color:#60748e;font-size:10px;letter-spacing:2px;margin:0 10px 8px}.nav{display:grid;gap:8px}.nav button{border:1px solid transparent;color:#a9bbd2;background:transparent;padding:13px 12px;text-align:left;border-radius:11px;font-weight:650}.nav button:hover,.nav button.active{background:#102542;border-color:#1e4970;color:white}.nav button span{display:inline-block;width:27px}.side-note{margin-top:auto;color:#68809e;font-size:11px;line-height:1.6}.main{flex:1;min-width:0;padding:30px clamp(18px,4vw,54px) 50px;max-width:1500px;margin:0 auto;width:100%}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:34px}.crumb{color:var(--muted);font-size:12px;letter-spacing:1.5px}.profile{display:flex;align-items:center;gap:10px;background:#0d192b;border:1px solid var(--line);padding:8px 13px;border-radius:30px;font-size:13px}.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#1d4ed8);display:grid;place-items:center}.page{display:none}.page.active{display:block}.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(32px,5vw,55px);margin:9px 0 10px;letter-spacing:-2px}.hero p{color:var(--muted);margin:0;line-height:1.6}.hero{margin-bottom:28px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:linear-gradient(145deg,#12213a,#0d1729);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 30px #0002}.stat-label{font-size:12px;color:var(--muted)}.stat-value{font-size:32px;font-weight:850;margin:12px 0 5px}.stat-foot{font-size:11px;color:#6f8ba9}.section-title{font-size:17px;margin:28px 0 13px}.two{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}.panel-title{font-weight:750;margin-bottom:15px}.muted{color:var(--muted);font-size:13px;line-height:1.6}.formrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.field{background:#081222;border:1px solid #29415f;border-radius:9px;color:white;padding:11px 12px;min-width:0;outline:none}.field:focus{border-color:var(--blue)}.formrow .field{flex:1}.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:white;border:0;border-radius:9px;padding:11px 16px;font-weight:750}.btn:hover{filter:brightness(1.15)}.btn.secondary{background:#182a43;border:1px solid #34516f}.btn.danger{background:#55202b;border:1px solid #854052}.list{display:grid;gap:9px}.list-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;background:#0a1424;border:1px solid #1d3049;border-radius:10px;font-size:13px}.tag{font-size:10px;color:var(--cyan);border:1px solid #245477;border-radius:20px;padding:5px 8px}.empty{color:#7890aa;text-align:center;padding:22px;font-size:13px}.weapon{font-size:26px;margin:10px 0;color:var(--cyan);font-weight:850;min-height:38px}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:#0b1728;color:#9db4ce}.tabs button.active{background:#12385a;color:white;border-color:#2673a6}.notice{border-left:3px solid var(--blue);padding:10px 13px;background:#0b1b30;color:#9bb4ce;border-radius:0 9px 9px 0;font-size:12px;line-height:1.5;margin-top:15px}footer{color:#506783;font-size:11px;text-align:center;margin-top:40px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.sidebar{width:205px}}
+@media(max-width:650px){.app{display:block}.sidebar{width:100%;padding:14px 15px;border-right:0;border-bottom:1px solid var(--line);gap:13px}.brand{justify-content:center}.nav-label,.side-note{display:none}.nav{grid-template-columns:repeat(3,1fr);gap:5px}.nav button{text-align:center;padding:10px 4px;font-size:11px}.nav button span{display:block;width:auto;font-size:17px;margin-bottom:4px}.main{padding:20px 14px 35px}.top{margin-bottom:25px}.grid{gap:9px}.card{padding:15px}.stat-value{font-size:26px}.profile{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">✦</div><div><strong>ASTRO HUB</strong><small>ASTROLEGION SYSTEM</small></div></div>
+  <div><p class="nav-label">MENU PRINCIPAL</p><nav class="nav">
+    <button class="active" data-page="home"><span>⌂</span>Visão geral</button>
+    <button data-page="stats"><span>▥</span>Astro Stats</button>
+    <button data-page="forge"><span>⚒</span>Minecraft Forge</button>
+    <button data-page="arena"><span>⚔</span>PvP Arena</button>
+  </nav></div>
+  <div class="side-note">SISTEMA DA ASTROLEGION<br>Uma equipe. Uma galáxia. Uma lenda.</div>
+</aside>
+<main class="main">
+  <div class="top"><div class="crumb">ASTROLEGION / <span id="crumb">VISÃO GERAL</span></div><div class="profile"><div class="avatar">✦</div><strong>AstroMinezinho</strong></div></div>
+
+  <section class="page active" id="home">
+    <div class="hero"><div class="eyebrow">✦ CENTRAL DE COMANDO</div><h1>Bem-vindo ao <span style="color:var(--blue)">ASTRO HUB.</span></h1><p>O centro de operações da ASTROLEGION. Acompanhe seus dados, crie equipamentos e registre batalhas.</p></div>
+    <div class="grid">
+      <div class="card"><div class="stat-label">⚔ TOTAL DE KILLS</div><div class="stat-value" id="homeKills">0</div><div class="stat-foot">Atualizado por você</div></div>
+      <div class="card"><div class="stat-label">🏆 VITÓRIAS</div><div class="stat-value" id="homeWins">0</div><div class="stat-foot">Conquistas registradas</div></div>
+      <div class="card"><div class="stat-label">🛡 DERROTAS</div><div class="stat-value" id="homeLosses">0</div><div class="stat-foot">Partidas registradas</div></div>
+      <div class="card"><div class="stat-label">👥 MEMBROS</div><div class="stat-value" id="homeMembers">0</div><div class="stat-foot">Membros do clã</div></div>
+    </div>
+    <h2 class="section-title">Acesso rápido</h2>
+    <div class="grid">
+      <div class="card"><div class="panel-title">▥ Astro Stats</div><p class="muted">Atualize os números e acompanhe o desempenho do clã.</p><button class="btn" onclick="showPage('stats')">Abrir stats →</button></div>
+      <div class="card"><div class="panel-title">⚒ Minecraft Forge</div><p class="muted">Gere nomes lendários para suas armas e ferramentas.</p><button class="btn" onclick="showPage('forge')">Forjar nome →</button></div>
+      <div class="card"><div class="panel-title">⚔ PvP Arena</div><p class="muted">Registre confrontos e monte o histórico de X1.</p><button class="btn" onclick="showPage('arena')">Entrar na arena →</button></div>
+      <div class="card"><div class="panel-title">✦ Identidade ASTRO</div><p class="muted">Disciplina, estratégia e respeito. A jornada continua.</p><span class="tag">ASTROLEGION</span></div>
+    </div>
+  </section>
+
+  <section class="page" id="stats">
+    <div class="hero"><div class="eyebrow">▥ DESEMPENHO DO CLÃ</div><h1>ASTRO <span style="color:var(--blue)">STATS</span></h1><p>Edite os dados para manter o painel atualizado.</p></div>
+    <div class="grid">
+      <div class="card"><div class="stat-label">TOTAL DE KILLS</div><div class="stat-value" id="sKills">0</div></div>
+      <div class="card"><div class="stat-label">VITÓRIAS</div><div class="stat-value" id="sWins">0</div></div>
+      <div class="card"><div class="stat-label">DERROTAS</div><div class="stat-value" id="sLosses">0</div></div>
+      <div class="card"><div class="stat-label">MEMBROS</div><div class="stat-value" id="sMembers">0</div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><div class="panel-title">Editar estatísticas</div><div class="formrow">
+      <input class="field" id="kills" type="number" min="0" placeholder="Kills"><input class="field" id="wins" type="number" min="0" placeholder="Vitórias"><input class="field" id="losses" type="number" min="0" placeholder="Derrotas"><input class="field" id="members" type="number" min="0" placeholder="Membros"><button class="btn" onclick="saveStats()">Salvar dados</button>
+    </div><div class="notice">Os números começam em zero para você inserir os dados reais do clã. Eles ficam salvos neste navegador.</div></div>
+  </section>
+
+  <section class="page" id="forge">
+    <div class="hero"><div class="eyebrow">⚒ FORJA DE EQUIPAMENTOS</div><h1>MINECRAFT <span style="color:var(--blue)">FORGE</span></h1><p>Crie um nome digno de uma arma lendária.</p></div>
+    <div class="two">
+      <div class="card"><div class="panel-title">Escolha seu equipamento</div><div class="tabs" id="weaponTabs">
+        <button class="active" data-weapon="Espada">⚔ Espada</button><button data-weapon="Machado">🪓 Machado</button><button data-weapon="Tridente">🔱 Tridente</button><button data-weapon="Clava">☄ Clava</button><button data-weapon="Picareta">⛏ Picareta</button>
+      </div><div class="muted" style="margin-top:18px">Nome gerado:</div><div class="weapon" id="weaponName">O Julgamento Final</div><div class="formrow"><button class="btn" onclick="forgeName()">✦ Forjar nome</button><button class="btn secondary" onclick="copyName()">Copiar</button></div></div>
+      <div class="card"><div class="panel-title">Forja da ASTRO</div><p class="muted">Cada arma merece uma identidade. Gere quantas ideias quiser e escolha seu próximo nome lendário.</p><div class="notice">Dica: nomes curtos e marcantes ficam incríveis em itens encantados.</div></div>
+    </div>
+  </section>
+
+  <section class="page" id="arena">
+    <div class="hero"><div class="eyebrow">⚔ REGISTRO DE CONFRONTOS</div><h1>PVP <span style="color:var(--blue)">ARENA</span></h1><p>Organize seus X1 e mantenha o histórico de batalhas.</p></div>
+    <div class="card"><div class="panel-title">Registrar novo X1</div><div class="formrow">
+      <input class="field" id="player1" placeholder="Jogador 1"><input class="field" id="player2" placeholder="Jogador 2"><select class="field" id="winner"><option value="1">Vitória do jogador 1</option><option value="2">Vitória do jogador 2</option></select><button class="btn" onclick="addMatch()">Registrar X1</button>
+    </div></div>
+    <h2 class="section-title">Histórico de batalhas</h2><div class="card"><div id="matches" class="list"><div class="empty">Nenhum X1 registrado ainda.</div></div><div class="formrow"><button class="btn secondary" onclick="clearMatches()">Limpar histórico</button></div></div>
+  </section>
+  <footer>ASTRO HUB • ASTROLEGION • FEITO PARA A GALÁXIA ASTRO ✦</footer>
+</main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const get=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+const put=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+let stats=get('astroStats',{kills:0,wins:0,losses:0,members:0});
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===name));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===name));$('crumb').textContent=({home:'VISÃO GERAL',stats:'ASTRO STATS',forge:'MINECRAFT FORGE',arena:'PVP ARENA'})[name];}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function renderStats(){for(const k of ['kills','wins','losses','members']){$('s'+k[0].toUpperCase()+k.slice(1)).textContent=stats[k].toLocaleString('pt-BR');$('home'+k[0].toUpperCase()+k.slice(1)).textContent=stats[k].toLocaleString('pt-BR');$(''+k).value=stats[k]}}
+function saveStats(){for(const k of ['kills','wins','losses','members'])stats[k]=Math.max(0,Number($(k).value)||0);put('astroStats',stats);renderStats()}
+renderStats();
+const names={Espada:['O Julgamento Final','Lâmina do Eclipse','Cortadora de Galáxias','Fúria Estelar','Último Suspiro','Sentença Cósmica','A Queda dos Reis','Vórtice Azul','Ruptura Celestial'],Machado:['Quebra-Mundos','Machado do Titã','Impacto Astral','Ruptura do Vazio','Fúria do Cometa'],Tridente:['Lança de Netuno','Trovão Abissal','Dente do Oceano','Despertar das Marés','Raio Celestial'],Clava:['Extinção','Colapso Estelar','Martelo do Infinito','Queda do Meteoro','Juízo do Vazio'],Picareta:['Mineradora Cósmica','Rompedora de Dimensões','Chave do Subsolo','Escavadora Estelar','Fenda Profunda']};
+let weapon='Espada';document.querySelectorAll('#weaponTabs button').forEach(b=>b.addEventListener('click',()=>{weapon=b.dataset.weapon;document.querySelectorAll('#weaponTabs button').forEach(x=>x.classList.toggle('active',x===b));forgeName()}));
+function forgeName(){const list=names[weapon];$('weaponName').textContent=list[Math.floor(Math.random()*list.length)]}
+function copyName(){const name=$('weaponName').textContent;if(navigator.clipboard?.writeText)navigator.clipboard.writeText(name).then(()=>alert('Nome copiado!')).catch(()=>alert(name));else alert(name)}
+let matches=get('astroMatches',[]);
+function renderMatches(){$('matches').innerHTML='';if(!matches.length){$('matches').innerHTML='<div class="empty">Nenhum X1 registrado ainda.</div>';return}matches.slice().reverse().forEach((m,i)=>{const div=document.createElement('div');div.className='list-item';const left=document.createElement('strong');left.textContent=m.p1+'  VS  '+m.p2;const right=document.createElement('span');right.className='tag';right.textContent='Vencedor: '+m.winner;div.append(left,right);$('matches').append(div)})}
+function addMatch(){const p1=$('player1').value.trim(),p2=$('player2').value.trim();if(!p1||!p2){alert('Preencha os dois jogadores!');return}if(p1.toLowerCase()===p2.toLowerCase()){alert('Escolha dois jogadores diferentes.');return}matches.push({p1,p2,winner:$('winner').value==='1'?p1:p2,date:new Date().toLocaleDateString('pt-BR')});put('astroMatches',matches);$('player1').value='';$('player2').value='';renderMatches()}
+function clearMatches(){if(!matches.length)return;if(confirm('Apagar todo o histórico de X1 deste navegador?')){matches=[];put('astroMatches',matches);renderMatches()}}
+renderMatches();
+</script>
+</body>
+</html>
